@@ -1,0 +1,27 @@
+foundations/tests/custom_drain.rs
+  0fefb03bba967d66 1-51
+foundations/src/telemetry/log/init.rs
+  0fefb03bba967d66 124-126
+foundations/src/telemetry/settings/logging.rs
+  0fefb03bba967d66 6-11,48-52,70-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8",
+  "base_commit_sha": "72827d5c834a9d9c0a03f8226c0cb4c960126626",
+  "prompts": {
+    "0fefb03bba967d66": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "589d3163-f9ec-46e0-a1ef-bcdc277f17c9",
+        "model": "unknown"
+      },
+      "human_author": "Aleksei Surikov",
+      "messages": [],
+      "total_additions": 109,
+      "total_deletions": 4,
+      "accepted_lines": 107,
+      "overriden_lines": 0
+    }
+  }
+}
