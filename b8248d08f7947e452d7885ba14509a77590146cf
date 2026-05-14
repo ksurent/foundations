@@ -1,0 +1,46 @@
+foundations/src/telemetry/log/init.rs
+  0fefb03bba967d66 124-126
+foundations/tests/custom_drain.rs
+  0fefb03bba967d66 1-2,5-31,34-42
+  bd17f21dff93fa97 3-4,33
+foundations/src/telemetry/log/testing.rs
+  0fefb03bba967d66 1,5,96-105
+foundations/src/telemetry/testing.rs
+  bd17f21dff93fa97 96-100
+  0fefb03bba967d66 6,16,91-95,101-102
+foundations/src/telemetry/settings/logging.rs
+  0fefb03bba967d66 6-11,48-52,70-111
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8",
+  "base_commit_sha": "b8248d08f7947e452d7885ba14509a77590146cf",
+  "prompts": {
+    "0fefb03bba967d66": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "589d3163-f9ec-46e0-a1ef-bcdc277f17c9",
+        "model": "unknown"
+      },
+      "human_author": "Aleksei Surikov",
+      "messages": [],
+      "total_additions": 226,
+      "total_deletions": 69,
+      "accepted_lines": 115,
+      "overriden_lines": 0
+    },
+    "bd17f21dff93fa97": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "06090b96-dea8-4d92-9488-f3c5817edf01",
+        "model": "unknown"
+      },
+      "human_author": null,
+      "messages": [],
+      "total_additions": 8,
+      "total_deletions": 27,
+      "accepted_lines": 8,
+      "overriden_lines": 0
+    }
+  }
+}
