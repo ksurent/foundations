@@ -1,0 +1,25 @@
+foundations/src/telemetry/log/testing.rs
+  87a86e601e4e103c 5,7,77
+foundations/src/telemetry/testing.rs
+  87a86e601e4e103c 53-57,59,104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8",
+  "base_commit_sha": "94a623f58030fd6c17fe6291230c554bc33a9779",
+  "prompts": {
+    "87a86e601e4e103c": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "7dbe2807-9150-473c-adfb-004e84d3948f",
+        "model": "unknown"
+      },
+      "human_author": "Aleksei Surikov",
+      "messages": [],
+      "total_additions": 36,
+      "total_deletions": 39,
+      "accepted_lines": 10,
+      "overriden_lines": 0
+    }
+  }
+}
